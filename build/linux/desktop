@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Name=My Product
+Comment=A NEXUS-MUSIC application
+# The Exec line includes %u to pass the URL to the application
+Exec=/usr/local/bin/nexus-music.exe %u
+Terminal=false
+Type=Application
+Icon=nexus-music.exe
+Categories=Utility;
+StartupWMClass=nexus-music.exe
+
+ 

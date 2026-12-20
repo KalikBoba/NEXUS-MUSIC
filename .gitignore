@@ -1,0 +1,27 @@
+# Сборка и артефакты
+bin/
+*.exe
+.task/
+
+# Фронтенд
+frontend/node_modules/
+frontend/dist/
+# Генерируется командой `wails3 generate bindings` (задача common:generate:bindings)
+frontend/bindings/
+
+# Rust
+rust-core/target/
+
+# Wails: мобильные/упаковочные артефакты (генерируются на машине)
+build/linux/appimage/build
+build/windows/nsis/MicrosoftEdgeWebview2Setup.exe
+build/ios/xcode/overlay.json
+build/ios/xcode/gen/
+build/android/overlay.json
+build/android/gen/
+
+# IDE / ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
